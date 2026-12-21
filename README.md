@@ -83,6 +83,13 @@ The project generates Excel files containing:
 - Top 5 students
 - Qualified students
 - Invalid records and their error reasons
+## Screenshots
+
+### Overall Statistics
+![Overall Statistics](screenshots/statistics.png)
+
+### City Statistics
+![City Statistics](screenshots/city_statistics.png)
 
 ## Data Validation Rules
 
